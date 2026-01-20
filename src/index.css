@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+.delay-100 { animation-delay: 0.1s; }
+.delay-200 { animation-delay: 0.2s; }
+.delay-300 { animation-delay: 0.3s; }
+.delay-400 { animation-delay: 0.4s; }
+
+.text-outline {
+  -webkit-text-stroke: 2px #0d2052;
+  color: transparent;
+}
+.input {
+  @apply w-full px-4 py-2 bg-[rgb(224,229,243)] border rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500;
+}
+.button {
+  @apply bg-[rgb(13,32,82)] text-white px-6 py-3 rounded-lg hover:bg-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-500;
+}
