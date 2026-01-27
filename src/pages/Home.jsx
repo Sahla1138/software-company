@@ -3,11 +3,13 @@ import VideoBackground from "../components/VideoBackground";
 
 export default function Home() {
   return (
-    
-   <div className=" ">
+    <section id="scrollspyHero" className=" h-screen ">
+      <div className=" ">
     <VideoBackground/>
 
    
     </div>
+    </section>
+ 
   );
 }

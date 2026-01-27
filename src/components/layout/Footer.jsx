@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 
 export default function Footer() {
   return (
-    <footer className="bg-gray-900 text-gray-300 mt-20">
+    <footer className="bg-gray-900 h-screen text-gray-300 mt-0 pt-20 pb-0">
       <div className="max-w-7xl my-10 mx-auto px-4 py-12 grid gap-8 md:grid-cols-4">
 
         <div>
@@ -22,7 +22,6 @@ export default function Footer() {
           </ul>
         </div>
 
-        {/* Quick Links */}
         <div>
           <h3 className="text-white font-semibold mb-3">Quick Links</h3>
           <ul className="space-y-2 text-sm">

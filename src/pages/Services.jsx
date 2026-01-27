@@ -3,32 +3,32 @@ const services = [
     title: "Web Development",
     desc: "Build fast, secure, and scalable websites tailored to your business needs.",
     img: "/images/services/web.jpg",
-    link: "/services/web-development",
+    link: "https://alison.com/course/diploma-in-e-commerce-web-development?utm_source=bing&utm_medium=cpc&utm_campaign=531498933&utm_content=1349103304973601&utm_term=kwd-84320121233428:loc-90&msclkid=c213749a141a1e0163bb1dea74edc680",
   },
   {
     title: "Mobile App Development",
     desc: "Design and develop high-performance Android and iOS apps with seamless user experiences.",
     img: "/images/services/mobile.jpg",
-    link: "/services/mobile-apps",
+    link: "https://www.pega.com/products/platform/ai-app-development?utm_source=bing&utm_medium=cpc&utm_campaign=B_India_Nonbrand_LC_AppDev_IA_Exact_CPNID_EN&utm_term=mobile%20app%20development&gloc=256383&utm_content=pcrid%7C%7Cpkw%7Ckwd-81570352920574%3Aloc-90%7Cpmt%7Ce%7Cpdv%7Cc%7C&gclid=182eef7caaee1c3db5a2860ccba264e4&gclsrc=3p.ds&msclkid=182eef7caaee1c3db5a2860ccba264e4",
   },
   {
     title: "Digital Marketing",
     desc: "Grow your brand online with SEO, social media marketing, and data-driven campaigns.",
     img: "/images/services/digital.jpg",
-    link: "/services/digital-marketing",
+    link: "https://www.forbes.com/advisor/business/what-is-digital-marketing/",
   },
   {
     title: "UI / UX Design",
     desc: "Create intuitive, engaging designs that enhance usability and delight users.",
     img: "/images/services/uiux.jpg",
-    link: "/services/ui-ux-design",
+    link: "https://www.elegantthemes.com/blog/design/ui-vs-ux-design",
   },
 ];
 
 
 export default function Services() {
   return (
-    <section className="py-16 bg-gradient-to-r from-white to-[#0d2052]">
+    <section id="services" className="py-16 bg-gradient-to-r from-white to-[#0d2052]">
       <div className="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-6">
 
         <div className="bg-gradient-to-t from-white to-[#0d2052] text-white p-6 min-h-[500px] flex flex-col justify-between">

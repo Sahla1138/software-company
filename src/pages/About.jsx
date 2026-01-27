@@ -20,7 +20,7 @@ export default function About() {
 
 
   return (
-    <section className="bg-gradient-to-r from-white to-[#0d2052]">
+    <section id="about" className="h-full bg-gradient-to-r from-white to-[#0d2052]">
       <div className="bg-[#05143b] text-white">
         <div className="max-w-7xl mx-auto px-6 py-20 text-center">
           <h1 className="text-4xl md:text-5xl font-bold">
@@ -102,7 +102,7 @@ export default function About() {
             solutions.
           </p>
           <a
-            href="/contact"
+            href="/Contact"
             className="inline-block mt-8 bg-indigo-600 hover:bg-indigo-700 transition px-8 py-3 rounded-lg font-semibold"
           >
             Contact Us

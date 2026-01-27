@@ -46,18 +46,18 @@ export default function Projects() {
  
  
    return (
-    <div className="min-h-screen  bg-gradient-to-r from-white to-[#0d2052]">
-      <h1 className="font-extrabold ml-20 mt-0 animation-pulse text-4xl">our</h1>
-      <h2 className="text-3xl font-bold ml-20 pl-5 my-2 text-gray-800
+    <section id="projects" className="h-full  bg-gradient-to-r from-white to-[#0d2052]">
+      <h1 className="font-extrabold text-center bg-[#0d2052] pt-10 mt-0 pb-0 animation-pulse text-4xl">our</h1>
+      <h2 className="text-3xl text-center font-bold bg-[#0d2052]  pt-0 pb-10  text-black
       ">Top-tier products</h2>
     <div className="grid md:grid-cols-2">
-       <aside className="w-64 bg-[#0d2052] text-white h-screen">
+       <aside className="w-64 py-5  bg-gradient-to-t from-white to-[#0d2052] text-white h-screen">
         <ul>
           {projects.map((project,index) => (
             <li
               key={index}
               onClick={() => setActiveProject(project)}
-              className={`cursor-pointer px-4 py-3 border- hover:bg-indigo-900 ${
+              className={`cursor-pointer underline px-4 py-3 border- hover:bg-indigo-900 ${
                 activeProject.name === project.name
                   ? "bg-[#0d2052] text-white font-medium text-4xl"
                   : ""
@@ -104,6 +104,6 @@ export default function Projects() {
       </main>
          
         </div>
-        </div>
+        </section>
   );
 }

@@ -7,6 +7,9 @@ import {
   ShieldCheck,
   Palette,
   Briefcase,
+  Flower2,
+  LucideFlower,
+  CloudCogIcon,
 } from "lucide-react";
 
 
@@ -27,32 +30,32 @@ export default function VideoBackground() {
   const services = [
   {
     title: "Custom Software Development",
-    icon: <Code size={22} />,
-    path: "/services/software",
+    icon: <Code size={30} />,
+    path: "https://www.mydevteam.com/insights/software-development/custom-software-development-guide",
   },
   {
     title: "Cloud Solutions",
-    icon: <Cloud size={22} />,
-    path: "/services/cloud",
+    icon: <CloudCogIcon size={30} />,
+    path: "https://www.hostinger.com/in/cloud-hosting?msclkid=99fd80bae4df1a220e1de9ca86570c3d&utm_source=bing&utm_medium=cpc&utm_campaign=Generic-Hosting|NT:Bing|LO:IN&utm_term=best+cloud+hosting+providers&utm_content=Cloud+-+PD:WH",
   },
   {
     title: "Data Analytics & AI",
-    icon: <Brain size={22} />,
-    path: "/services/ai",
+    icon: <Brain size={30} />,
+    path: "https://www.qlik.com/us/lp/sem/generative-ai-report?gclid=d4e7720ab7951ee966a51b7ad54e4506&gclsrc=3p.ds&&utm_team=DIG&utm_subtype=cpc_nb&ppc_id=&kw=ai%20analytics&utm_content=_pcrid__pmt_e_pkw_ai%20analytics_pdv_c_mslid__pgrid_1311718624718239_ptaid_kwd-81982722706350:loc-90&utm_source=bing&utm_medium=cpc&utm_campaign=Qlik_India_Bing_NB_DA_General_EN&utm_term=ai%20analytics&_bt=&_bm=e&_bn=o&msclkid=d4e7720ab7951ee966a51b7ad54e4506",
   },
   {
     title: "Quality Assurance",
-    icon: <ShieldCheck size={22} />,
-    path: "/services/qa",
+    icon: <ShieldCheck size={30} />,
+    path: "https://www.lisec.com/solutions/software/?msclkid=42d79ef0f2a41df4cabdf78091ea183b&utm_source=bing&utm_medium=cpc&utm_campaign=Bing_INT_RLSA_Themen&utm_term=quality%20assurance%20software%20ig%20production&utm_content=Glas_Software_Qualit%C3%A4t",
   },
   {
     title: "UI / UX Design",
-    icon: <Palette size={22} />,
-    path: "/services/ui-ux",
+    icon: <Palette size={30} />,
+    path: "https://www.acte.in/ux-ui-design-explained",
   },
   {
     title: "IT Consulting",
-    icon: <Briefcase size={22} />,
+    icon: <Briefcase size={30} />,
     path: "/services/consulting",
   },
 ];
@@ -91,7 +94,7 @@ export default function VideoBackground() {
         </div>
 
 <div>
-<div className="grid grid-cols-2 md:grid-cols-2 gap-4 mt-4">
+<div className="grid grid-cols-2 md:grid-cols-2 gap-4 mt-20">
 
   {services.map((service, i) => (
     <Link
